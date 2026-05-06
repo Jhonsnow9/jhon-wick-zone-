@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JHON WICK ZONE</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f0f0f;
+            color: white;
+        }
+
+        header {
+            background: black;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid red;
+        }
+
+        header h1 {
+            margin: 0;
+            color: red;
+            font-size: 40px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            color: #ccc;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .offers {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1c1c1c;
+            padding: 15px;
+            border-radius: 10px;
+            transition: 0.3s;
+            border: 1px solid #333;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            border-color: red;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: red;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 15px;
+            background: red;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: darkred;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: black;
+            margin-top: 20px;
+            border-top: 2px solid red;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>JHON WICK ZONE</h1>
+    <p>Ultimate Gaming Deals & Action Zone</p>
+</header>
+
+<div class="container">
+    <h2>🔥 Latest Game Offers</h2>
+
+    <div class="offers">
+        <div class="card">
+            <h3>Call of Duty</h3>
+            <p>Special Discount Available</p>
+            <a href="#" class="btn">Get Offer</a>
+        </div>
+
+        <div class="card">
+            <h3>Overwatch</h3>
+            <p>Exclusive Skins & Deals</p>
+            <a href="#" class="btn">Get Offer</a>
+        </div>
+
+        <div class="card">
+            <h3>Apex Legends</h3>
+            <p>Free Rewards & Battle Pass</p>
+            <a href="#" class="btn">Get Offer</a>
+        </div>
+
+        <div class="card">
+            <h3>Rainbow Six Siege</h3>
+            <p>Up to 50% OFF</p>
+            <a href="#" class="btn">Get Offer</a>
+        </div>
+
+        <div class="card">
+            <h3>XYZ Game</h3>
+            <p>Coming Soon Big Offers</p>
+            <a href="#" class="btn">Get Offer</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 JHON WICK ZONE | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
